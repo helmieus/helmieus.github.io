@@ -19,7 +19,7 @@ title: Mohamad Helmi # the main title
 tagline: Your future hacker # it will display as the subtitle
 
 description: >- # used by seo meta and the atom feed
-  Hi, I'm Helmi,
+  Hi, I'm Mohamad Helmi Mohamad Sayono (Helmi),
   This space is my digital notebook — no fluff, no fake expertise.
   Just raw notes, mistakes, and small wins as I prepare for a career in offensive security.
   If you’re also learning in public: salam, and keep going.
@@ -37,7 +37,7 @@ github:
 social:
   # Change to your full name.
   # It will be displayed as the default author of the posts and the copyright owner in the Footer
-  name: Mohamad Helmi # change to your full name
+  name: Mohamad Helmi Mohamad Sayono # change to your full name
   email: buayadarat23@gmail.com # change to your email address
   links:
     # The first element serves as the copyright owner's link

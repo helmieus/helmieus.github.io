@@ -4,7 +4,7 @@ icon: fas fa-info-circle
 order: 4
 ---
 
-Hi, I'm **Mohamad Helmi** — a final-year Network Engineering student from Malaysia with a deep curiosity for how things work... and how to break them (legally, of course 😉).
+Hi, I'm **Mohamad Helmi Mohamad Sayono** (goes by Helmi) — a final-year Network Engineering student from Malaysia with a deep curiosity for how things work... and how to break them (legally, of course 😉).
 
 I started my cybersecurity journey during matriculation after stumbling upon a TikTok video about TryHackMe. Since then, I’ve been hooked on CTFs, red teaming labs, and building (and sometimes breaking) web apps with Laravel.
 
