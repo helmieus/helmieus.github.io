@@ -4,24 +4,24 @@ icon: fas fa-info-circle
 order: 4
 ---
 
-Hi, I'm **Mohamad Helmi Mohamad Sayono** (goes by Helmi) — a final-year Network Engineering student from Malaysia with a deep curiosity for how things work... and how to break them (legally, of course 😉).
+Hi, I'm **Mohamad Helmi Mohamad Sayono** (Helmi), a Security Analyst.
 
-I started my cybersecurity journey during matriculation after stumbling upon a TikTok video about TryHackMe. Since then, I’ve been hooked on CTFs, red teaming labs, and building (and sometimes breaking) web apps with Laravel.
+Mostly I do pentest at work. Some Wazuh monitoring too, but that's not my main scope. Right now I'm pushing to go deeper into hacking, aiming for a red team role, and studying for OSCP and CPTS.
 
-Oh, and I have **Cerebral Palsy (CP)**.  
-But it doesn’t stop me from walking, running, typing fast, or diving into terminal sessions at 2 AM. I just do things at my own pace — and that’s perfectly okay.
+Got into this during matriculation after seeing a TikTok about TryHackMe. From there it was CTFs, red teaming labs, and some Laravel — building web apps, sometimes breaking my own.
 
-When I’m not debugging Laravel code or exploiting misconfigured machines, you’ll find me:
-- Planning my next move abroad — because I believe offensive security has no borders 🌍  
-- Quietly grinding through CTFs at 2 AM, one exploit at a time  
-- Or just walking around my hometown, thinking about how to build (and break) better systems
+I have Cerebral Palsy (CP). Doesn't stop me from any of this, just means I go at my own pace.
+
+Outside work:
+- CTFs, or Android bug bounty
+- Writing up whatever I just learned or broke
+- Traveling when I can
+
+Been to Indonesia, Australia, Japan, and Brunei so far, mostly solo. Solo travel keeps me independent and gives me peace of mind, and widens how I see Allah's creation. Also, I'm single, haha.
 
 ![borobudur temple](/assets/img/personal/about.jpg){: w="700" h="100"}
-_That's me travel around_
+_Somewhere in Indonesia_
 
-This blog is my digital notebook — where I document my learning, mistakes, and small wins. No fluff. Just real progress.
+This blog is where I keep notes on what I'm learning — writeups, mistakes, small wins. No fluff.
 
-> “Firewalls don’t care how I talk. They only care if you know the right command.”  
-
-Thanks for stopping by.  
-Stay curious. Stay kind. And keep hacking — the ethical way. 💙
+Thanks for reading.

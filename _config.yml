@@ -16,12 +16,12 @@ timezone:
 
 title: Mohamad Helmi # the main title
 
-tagline: Your future hacker # it will display as the subtitle
+tagline: Security Analyst, learning in public # it will display as the subtitle
 
 description: >- # used by seo meta and the atom feed
   Hi, I'm Mohamad Helmi Mohamad Sayono (Helmi),
   This space is my digital notebook — no fluff, no fake expertise.
-  Just raw notes, mistakes, and small wins as I prepare for a career in offensive security.
+  Just raw notes, mistakes, and small wins as I grow into offensive security.
   If you’re also learning in public: salam, and keep going.
 
 # Fill in the protocol & hostname for your site.
